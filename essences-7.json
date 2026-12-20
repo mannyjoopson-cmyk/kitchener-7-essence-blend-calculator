@@ -1,0 +1,12 @@
+{
+  "system": "7-Axis Facial & Style Essence Framework",
+  "essences": [
+    {"id": "dramatic", "yinYang": "Sharp Yang", "lines": "Long vertical, angular, structured"},
+    {"id": "natural", "yinYang": "Blunt Yang", "lines": "Relaxed, unconstructed, textured"},
+    {"id": "classic", "yinYang": "Balanced", "lines": "Symmetrical, moderate, tailored"},
+    {"id": "gamine", "yinYang": "Staccato Yin-Yang Mix", "lines": "Compact, high-contrast, playful geometry"},
+    {"id": "romantic", "yinYang": "Lush Yin", "lines": "Curved, draped, rich detail"},
+    {"id": "ingenue", "yinYang": "Youthful Small-Scale Yin", "lines": "Delicate, rounded, crisp small details"},
+    {"id": "ethereal", "yinYang": "Elongated S-Curve Yin", "lines": "Light, flowing, iridescent, soft elongated lines"}
+  ]
+}
